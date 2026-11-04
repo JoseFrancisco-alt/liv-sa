@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Espaço Liv Sá · Eventos e Wine Bar em Jaraguá, Maceió</title>
+  <meta name="description" content="Wine bar e espaço de eventos num casarão histórico em Jaraguá, Maceió. 200 rótulos, de quinta a sábado. Reserve sua mesa ou seu evento.">
+  <meta name="theme-color" content="#0f2f1d">
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+  <link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+  <div class="bg-base" id="bgBase" aria-hidden="true"></div>
+  <div class="bg-wipe" id="bgWipe" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="ico-casa" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 37h32M6 37V12h28v25M4 12h32M8 12V8h24v4M12 37V24a3 3 0 0 1 6 0v13M22 37V24a3 3 0 0 1 6 0v13M10 20h20M10 16v-2M15 16v-2M20 16v-2M25 16v-2M30 16v-2"/></g></symbol>
+  </svg>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#topo" class="wordmark small" aria-label="Espaço Liv Sá — início"><span class="wm-top">Espaço</span><span class="wm-mid">Liv <svg class="wm-ico" viewBox="0 0 40 40"><use href="#ico-casa"/></svg> Sá</span></a>
+    <nav class="links" id="links">
+      <a href="#casa">A casa</a>
+      <a href="#noites">Noites</a>
+      <a href="#cozinha">Cozinha &amp; vinhos</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#visite">Visite</a>
+    </nav>
+    <a href="#" class="btn btn-gold js-wa" data-msg="Olá! Quero reservar uma mesa no Espaço Liv Sá.">Reservar mesa</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="topo" data-theme="g0">
+    <div class="hero-bg" aria-hidden="true"><img src="img/hero.jpg" alt=""></div>
+    <div class="hero-text">
+      <p class="kicker">Eventos &amp; Wine Bar · Jaraguá, Maceió</p>
+      <h1 class="hero-title">
+        <span class="ln"><span>Vinho, música</span></span>
+        <span class="ln"><span>e um casarão</span></span>
+        <span class="ln"><span><em>no coração</em></span></span>
+        <span class="ln"><span>de Jaraguá.</span></span>
+      </h1>
+      <p class="hero-sub">Quinta a sábado, a partir das 18h. Reserve sua mesa ou seu evento em 1 minuto pelo WhatsApp.</p>
+      <div class="hero-ctas">
+        <a href="#" class="btn btn-gold js-wa" data-msg="Olá! Quero reservar uma mesa no Espaço Liv Sá.">Reservar mesa</a>
+        <a href="#eventos" class="btn btn-line">Fazer meu evento</a>
+      </div>
+    </div>
+    <ul class="hero-facts">
+      <li><b>Qui a sáb</b><span>a partir das 18h</span></li>
+      <li><b>200</b><span>rótulos na carta</span></li>
+      <li><b>4,8 ★</b><span>no Google</span></li>
+    </ul>
+  </section>
+
+  <!-- A CASA -->
+  <section class="casa" id="casa" data-theme="g2">
+    <div class="casa-head">
+      <p class="kicker">A casa</p>
+      <h2 class="title">Tijolo aparente,<br><em>luz baixa</em> e taça cheia.</h2>
+      <p class="lead">O Liv Sá ocupa um casarão em Jaraguá, o bairro mais antigo de Maceió. Lá dentro, as paredes de tijolo, a luz quente e a carta de vinhos fazem o resto: jantar a dois, mesa com os amigos ou uma noite inteira de evento.</p>
+    </div>
+    <div class="casa-gallery">
+      <figure class="g g1" data-speed="-.08"><img src="img/hero.jpg" alt="Salão com paredes de tijolo e mesas postas"></figure>
+      <figure class="g g2" data-speed=".06"><img src="img/taca.png" alt="Taça de vinho na mesa"></figure>
+      <figure class="g g3" data-speed="-.04"><img src="img/brinde.png" alt="Amigos brindando com vinho"></figure>
+    </div>
+  </section>
+
+  <!-- NOITES (carrossel travado) -->
+  <section class="noites" id="noites" data-theme="g1">
+    <div class="nt-pin">
+      <div class="nt-head">
+        <p class="kicker">Quinta, sexta e sábado</p>
+        <h2 class="title">Três dias.<br><em>Três experiências.</em></h2>
+      </div>
+      <div class="nt-track" id="ntTrack">
+        <article class="nt-card"><div class="nt-img"><img src="img/sexta.png" alt=""></div><p class="nt-tag">Toda sexta</p><h3>Sexta do Vinho</h3><p>A noite mais esperada da semana, com a carta de vinhos em destaque.</p></article>
+        <article class="nt-card"><div class="nt-img"><img src="img/taca.png" alt=""></div><p class="nt-tag">No cardápio</p><h3>Rodízio</h3><p>Pra quem quer provar de tudo sem pressa, do começo ao fim da noite.</p></article>
+        <article class="nt-card"><div class="nt-img"><img src="img/brinde.png" alt=""></div><p class="nt-tag">Em cartaz</p><h3>Musicais &amp; shows</h3><p>Espetáculos como RENT, o musical, no palco do casarão.</p></article>
+        <article class="nt-card"><div class="nt-img"><img src="img/hero.jpg" alt=""></div><p class="nt-tag">Edição especial</p><h3>Liv Sá Discovery</h3><p>Noites temáticas pra descobrir rótulos e harmonizações novas.</p></article>
+      </div>
+          </div>
+  </section>
+
+  <!-- COZINHA & VINHOS -->
+  <section class="cozinha" id="cozinha" data-theme="g0">
+    <div class="cz-wine">
+      <p class="kicker">Carta de vinhos</p>
+      <p class="cz-num"><span id="countWine">0</span><small>rótulos</small></p>
+      <p class="lead">Tintos, brancos, rosés e espumantes, do vinho da casa ao rótulo de guardar. A equipe te ajuda a escolher.</p>
+    </div>
+    <div class="cz-menu">
+      <p class="kicker">Da cozinha</p>
+      <h2 class="title">O que o povo<br><em>sempre pede</em></h2>
+      <ul class="dishes">
+        <li><span class="d-name">Polvo</span><span class="d-dots"></span><span class="d-kind">entrada</span></li>
+        <li><span class="d-name">Carpaccio</span><span class="d-dots"></span><span class="d-kind">entrada</span></li>
+        <li><span class="d-name">Massa com filé ao molho gorgonzola</span><span class="d-dots"></span><span class="d-kind">principal</span></li>
+        <li><span class="d-name">Coquetéis da casa</span><span class="d-dots"></span><span class="d-kind">bar</span></li>
+      </ul>
+      <p class="cz-note">Média de R$ 100–120 por pessoa</p>
+      <a href="#" class="btn btn-line js-wa" data-msg="Olá! Pode me mandar o menu do Espaço Liv Sá?">Pedir o menu completo</a>
+    </div>
+  </section>
+
+  <!-- EVENTOS -->
+  <section class="eventos" id="eventos" data-theme="g3">
+    <div class="ev-photo"><div class="arch-frame"><img src="img/eventos.png" alt="Salão montado para evento, com mesas postas e luzes na parede de tijolo"></div></div>
+    <div class="ev-text">
+      <p class="kicker">Eventos</p>
+      <h2 class="title">O espaço perfeito<br><em>pro seu evento.</em></h2>
+      <p class="lead">Aniversário, confraternização, jantar da empresa ou casamento intimista. A casa inteira pode ser sua.</p>
+      <form class="ev-form" id="evForm">
+        <label>Tipo de evento
+          <select id="evType"><option>Aniversário</option><option>Confraternização</option><option>Corporativo</option><option>Casamento intimista</option><option>Outro</option></select>
+        </label>
+        <div class="ev-row">
+          <label>Convidados<input id="evPeople" type="number" min="10" step="10" value="50"></label>
+          <label>Data<input id="evDate" type="date"></label>
+        </div>
+        <a href="#" class="btn btn-gold btn-block" id="evSend">Pedir orçamento no WhatsApp</a>
+      </form>
+    </div>
+  </section>
+
+  <!-- AGENDA -->
+  <section class="agenda" id="agenda" data-theme="g1">
+    <p class="kicker">Em cartaz</p>
+    <a class="ag-item" href="https://www.instagram.com/espaco.liv.sa/" target="_blank" rel="noopener">
+      <span class="ag-date"><b>03</b>dez</span>
+      <span class="ag-name">RENT — Viva a Bohemia!<small>Quinta · 20h · o musical no casarão</small></span>
+      <span class="ag-go">Ver no Instagram ↗</span>
+    </a>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="reviews" data-theme="g0">
+    <p class="rv-score"><b>4,8</b><span>★★★★★</span><small>avaliação no Google</small></p>
+    <div class="rv-list">
+      <blockquote>“Preço justo, comida saborosa, equipe atenciosa, música agradável!”<cite>Aline S.</cite></blockquote>
+      <blockquote>“Tinha uma boa variedade de opções, entradas de polvo e carpaccio muito boas.”<cite>Arthur D.</cite></blockquote>
+      <blockquote>“Pedimos uma massa com filé ao molho gorgonzola.”<cite>Wesley M.</cite></blockquote>
+    </div>
+  </section>
+
+  <!-- VISITE -->
+  <section class="visite" id="visite" data-theme="g2">
+    <div class="vs-text">
+      <p class="kicker">Visite</p>
+      <h2 class="title">Te esperamos<br><em>em Jaraguá.</em></h2>
+      <dl>
+        <div><dt>Endereço</dt><dd>R. Sá e Albuquerque, 620<br>Jaraguá, Maceió/AL · 57022-180</dd></div>
+        <div><dt>Horário</dt><dd>Quinta a sábado, a partir das 18h</dd></div>
+        <div><dt>Telefone</dt><dd>(82) 99998-9214</dd></div>
+      </dl>
+      <div class="vs-ctas">
+        <a href="#" class="btn btn-gold js-wa" data-msg="Olá! Quero reservar uma mesa no Espaço Liv Sá.">Reservar mesa</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Espa%C3%A7o%20Liv%20S%C3%A1%2C%20R.%20S%C3%A1%20e%20Albuquerque%2C%20620%20-%20Jaragu%C3%A1%2C%20Macei%C3%B3%20-%20AL" class="btn btn-line" target="_blank" rel="noopener">Como chegar ↗</a>
+      </div>
+    </div>
+    <div class="vs-map"><iframe title="Mapa do Espaço Liv Sá" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=R.%20S%C3%A1%20e%20Albuquerque%2C%20620%20-%20Jaragu%C3%A1%2C%20Macei%C3%B3%20-%20AL&z=16&output=embed"></iframe></div>
+  </section>
+
+  <footer class="footer">
+    <div class="wordmark mid"><span class="wm-top">Espaço</span><span class="wm-mid">Liv <svg class="wm-ico" viewBox="0 0 40 40"><use href="#ico-casa"/></svg> Sá</span><span class="wm-bot">desde 2023</span></div>
+    <div class="ft-links">
+      <a href="https://www.instagram.com/espaco.liv.sa/" target="_blank" rel="noopener">Instagram @espaco.liv.sa</a>
+      <a href="#" class="js-wa" data-msg="Olá, Espaço Liv Sá!">WhatsApp</a>
+      <span>Jaraguá · Maceió/AL</span>
+    </div>
+  </footer>
+
+  <!-- barra do celular -->
+  <div class="mbar" id="mbar"><a href="#" class="btn btn-gold js-wa" data-msg="Olá! Quero reservar uma mesa no Espaço Liv Sá.">Reservar mesa</a><a href="#eventos" class="btn btn-line">Evento</a></div>
+
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="script.js?v=7"></script>
+</body>
+</html>
